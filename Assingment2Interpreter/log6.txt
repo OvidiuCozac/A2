@@ -1,0 +1,252 @@
+ExeStack:
+[(int x;(int y;(x = 5;(y = 7;(Print((x < y));(Print((x == y));Print((x >= y))))))))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(int y;(x = 5;(y = 7;(Print((x < y));(Print((x == y));Print((x >= y))))))), int x]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(int y;(x = 5;(y = 7;(Print((x < y));(Print((x == y));Print((x >= y)))))))]
+SymTable:
+{x=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(x = 5;(y = 7;(Print((x < y));(Print((x == y));Print((x >= y)))))), int y]
+SymTable:
+{x=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(x = 5;(y = 7;(Print((x < y));(Print((x == y));Print((x >= y))))))]
+SymTable:
+{x=0, y=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(y = 7;(Print((x < y));(Print((x == y));Print((x >= y))))), x = 5]
+SymTable:
+{x=0, y=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(y = 7;(Print((x < y));(Print((x == y));Print((x >= y)))))]
+SymTable:
+{x=5, y=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(Print((x < y));(Print((x == y));Print((x >= y)))), y = 7]
+SymTable:
+{x=5, y=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(Print((x < y));(Print((x == y));Print((x >= y))))]
+SymTable:
+{x=5, y=7}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(Print((x == y));Print((x >= y))), Print((x < y))]
+SymTable:
+{x=5, y=7}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(Print((x == y));Print((x >= y)))]
+SymTable:
+{x=5, y=7}
+Out:
+[true]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print((x >= y)), Print((x == y))]
+SymTable:
+{x=5, y=7}
+Out:
+[true]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print((x >= y))]
+SymTable:
+{x=5, y=7}
+Out:
+[true, false]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[]
+SymTable:
+{x=5, y=7}
+Out:
+[true, false, false]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(int x;(int y;(x = 5;(y = 7;(Print((x < y));(Print((x == y));Print((x >= y))))))))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(int y;(x = 5;(y = 7;(Print((x < y));(Print((x == y));Print((x >= y))))))), int x]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(int y;(x = 5;(y = 7;(Print((x < y));(Print((x == y));Print((x >= y)))))))]
+SymTable:
+{x=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(x = 5;(y = 7;(Print((x < y));(Print((x == y));Print((x >= y)))))), int y]
+SymTable:
+{x=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(x = 5;(y = 7;(Print((x < y));(Print((x == y));Print((x >= y))))))]
+SymTable:
+{x=0, y=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(y = 7;(Print((x < y));(Print((x == y));Print((x >= y))))), x = 5]
+SymTable:
+{x=0, y=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(y = 7;(Print((x < y));(Print((x == y));Print((x >= y)))))]
+SymTable:
+{x=5, y=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(Print((x < y));(Print((x == y));Print((x >= y)))), y = 7]
+SymTable:
+{x=5, y=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(Print((x < y));(Print((x == y));Print((x >= y))))]
+SymTable:
+{x=5, y=7}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(Print((x == y));Print((x >= y))), Print((x < y))]
+SymTable:
+{x=5, y=7}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(Print((x == y));Print((x >= y)))]
+SymTable:
+{x=5, y=7}
+Out:
+[true]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print((x >= y)), Print((x == y))]
+SymTable:
+{x=5, y=7}
+Out:
+[true]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print((x >= y))]
+SymTable:
+{x=5, y=7}
+Out:
+[true, false]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[]
+SymTable:
+{x=5, y=7}
+Out:
+[true, false, false]
+FileTable:
+[]
+--------------------------------------------------

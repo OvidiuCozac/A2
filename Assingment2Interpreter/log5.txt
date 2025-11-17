@@ -1,0 +1,216 @@
+ExeStack:
+[(bool a;(bool b;(a = true;(b = false;(Print((a and b));Print((a or b)))))))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(bool b;(a = true;(b = false;(Print((a and b));Print((a or b)))))), bool a]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(bool b;(a = true;(b = false;(Print((a and b));Print((a or b))))))]
+SymTable:
+{a=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(a = true;(b = false;(Print((a and b));Print((a or b))))), bool b]
+SymTable:
+{a=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(a = true;(b = false;(Print((a and b));Print((a or b)))))]
+SymTable:
+{a=false, b=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(b = false;(Print((a and b));Print((a or b)))), a = true]
+SymTable:
+{a=false, b=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(b = false;(Print((a and b));Print((a or b))))]
+SymTable:
+{a=true, b=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(Print((a and b));Print((a or b))), b = false]
+SymTable:
+{a=true, b=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(Print((a and b));Print((a or b)))]
+SymTable:
+{a=true, b=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print((a or b)), Print((a and b))]
+SymTable:
+{a=true, b=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print((a or b))]
+SymTable:
+{a=true, b=false}
+Out:
+[false]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[]
+SymTable:
+{a=true, b=false}
+Out:
+[false, true]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(bool a;(bool b;(a = true;(b = false;(Print((a and b));Print((a or b)))))))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(bool b;(a = true;(b = false;(Print((a and b));Print((a or b)))))), bool a]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(bool b;(a = true;(b = false;(Print((a and b));Print((a or b))))))]
+SymTable:
+{a=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(a = true;(b = false;(Print((a and b));Print((a or b))))), bool b]
+SymTable:
+{a=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(a = true;(b = false;(Print((a and b));Print((a or b)))))]
+SymTable:
+{a=false, b=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(b = false;(Print((a and b));Print((a or b)))), a = true]
+SymTable:
+{a=false, b=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(b = false;(Print((a and b));Print((a or b))))]
+SymTable:
+{a=true, b=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(Print((a and b));Print((a or b))), b = false]
+SymTable:
+{a=true, b=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(Print((a and b));Print((a or b)))]
+SymTable:
+{a=true, b=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print((a or b)), Print((a and b))]
+SymTable:
+{a=true, b=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print((a or b))]
+SymTable:
+{a=true, b=false}
+Out:
+[false]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[]
+SymTable:
+{a=true, b=false}
+Out:
+[false, true]
+FileTable:
+[]
+--------------------------------------------------

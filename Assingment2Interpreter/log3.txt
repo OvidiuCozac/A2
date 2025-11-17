@@ -1,0 +1,198 @@
+ExeStack:
+[(bool a;(int v;(a = true;((IF(a) THEN(v = 2) ELSE(v = 3));Print(v)))))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(int v;(a = true;((IF(a) THEN(v = 2) ELSE(v = 3));Print(v)))), bool a]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(int v;(a = true;((IF(a) THEN(v = 2) ELSE(v = 3));Print(v))))]
+SymTable:
+{a=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(a = true;((IF(a) THEN(v = 2) ELSE(v = 3));Print(v))), int v]
+SymTable:
+{a=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(a = true;((IF(a) THEN(v = 2) ELSE(v = 3));Print(v)))]
+SymTable:
+{a=false, v=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[((IF(a) THEN(v = 2) ELSE(v = 3));Print(v)), a = true]
+SymTable:
+{a=false, v=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[((IF(a) THEN(v = 2) ELSE(v = 3));Print(v))]
+SymTable:
+{a=true, v=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print(v), (IF(a) THEN(v = 2) ELSE(v = 3))]
+SymTable:
+{a=true, v=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print(v), v = 2]
+SymTable:
+{a=true, v=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print(v)]
+SymTable:
+{a=true, v=2}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[]
+SymTable:
+{a=true, v=2}
+Out:
+[2]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(bool a;(int v;(a = true;((IF(a) THEN(v = 2) ELSE(v = 3));Print(v)))))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(int v;(a = true;((IF(a) THEN(v = 2) ELSE(v = 3));Print(v)))), bool a]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(int v;(a = true;((IF(a) THEN(v = 2) ELSE(v = 3));Print(v))))]
+SymTable:
+{a=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(a = true;((IF(a) THEN(v = 2) ELSE(v = 3));Print(v))), int v]
+SymTable:
+{a=false}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[(a = true;((IF(a) THEN(v = 2) ELSE(v = 3));Print(v)))]
+SymTable:
+{a=false, v=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[((IF(a) THEN(v = 2) ELSE(v = 3));Print(v)), a = true]
+SymTable:
+{a=false, v=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[((IF(a) THEN(v = 2) ELSE(v = 3));Print(v))]
+SymTable:
+{a=true, v=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print(v), (IF(a) THEN(v = 2) ELSE(v = 3))]
+SymTable:
+{a=true, v=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print(v), v = 2]
+SymTable:
+{a=true, v=0}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[Print(v)]
+SymTable:
+{a=true, v=2}
+Out:
+[]
+FileTable:
+[]
+--------------------------------------------------
+ExeStack:
+[]
+SymTable:
+{a=true, v=2}
+Out:
+[2]
+FileTable:
+[]
+--------------------------------------------------
